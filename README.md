@@ -7,9 +7,9 @@ A ready-to-run project which takes your daily activity record in a form of .xls 
 python compiler 
 ## Files
 12621146.py    your program
-daily_data.xls    your records
+12621146.xls    your records
 
 ## Run it
 
-Open a terminal in this folder and run:
+Open a terminal in this folder and run: python 12621146.py
 
